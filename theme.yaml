@@ -1,0 +1,161 @@
+# Phosphor, a theme of the dashboard for any game: by night the phosphor of a terminal on black, in three colours, the grid of the net in wire; by day the
+# paper of a company manual and of carbon forms, its ink the blue of the carbon.
+name: Phosphor
+version: 1.0.0
+engine: "0.34"
+fonts:
+  - {family: Saira Condensed, file: fonts/SairaCondensed-SemiBold.ttf, weight: 600, license: fonts/OFL-Saira.txt}
+  - {family: Saira Condensed, file: fonts/SairaCondensed-Bold.ttf, weight: 700, license: fonts/OFL-Saira.txt}
+  - {family: IBM Plex Sans, file: fonts/IBMPlexSans.ttf, weight: 100 700, license: fonts/OFL-IBMPlex.txt}
+  - {family: IBM Plex Mono, file: fonts/IBMPlexMono-Regular.ttf, weight: 400, license: fonts/OFL-IBMPlex.txt}
+  - {family: IBM Plex Mono, file: fonts/IBMPlexMono-SemiBold.ttf, weight: 600, license: fonts/OFL-IBMPlex.txt}
+text-font: IBM Plex Sans
+title-font: Saira Condensed
+story-font: IBM Plex Mono
+# The terminal's type reads larger than a text face of the same size: the story two points smaller, in the chat, the scene's line and the book.
+story-size: 0.88
+number-font: title
+corners: 6
+titles: {case: capitals, spacing: 0.05}
+cards:
+  inner-line: none
+  ornament: images/register.svg
+  corner: cut
+  texture: {picture: images/dots.svg, fit: tile}
+buttons: {shape: cut}
+tabs: {shape: square}
+# What is measured, a bar, and what is counted, a mark each: both slanted, wherever the page draws them.
+bars: {shape: slanted}
+pips: {shape: slanted}
+shadows: sharp
+papers: {documents: "#efece2", maps: "#e8e5d9"}
+portraits: {shape: round, frame: thin}
+style: style.css
+icons:
+  party: icons/party.svg
+  scene: icons/scene.svg
+  combat: icons/combat.svg
+  journal: icons/journal.svg
+  world: icons/world.svg
+  saves: icons/saves.svg
+  help: icons/help.svg
+  settings: icons/settings.svg
+  about: icons/about.svg
+  packages: icons/packages.svg
+  menu: icons/menu.svg
+light:
+  paper: "#e9e7df"
+  panel: "#f7f6f1"
+  panel-2: "#efede5"
+  float: "#fbfaf6"
+  rule: "#c8c4b5"
+  ink: "#1b1d24"
+  muted: "#53555f"
+  accent: "#2b3889"
+  gold: "#874300"
+  on-gold: "#ffffff"
+  gold-ink: "#8a4600"
+  action: "#2b3889"
+  on-action: "#ffffff"
+  dice: "#2b3889"
+  on-dice: "#ffffff"
+  ally: "#005f72"
+  low: "#ad261b"
+  card-edge: "#b4af9e"
+  bar-edge: "#2b3889"
+  page-texture: {picture: images/grid-light.svg, fit: tile}
+  head-picture: {picture: images/net-light.svg, fit: cover}
+  # The pictures are drawn without colours: the grid and the net in the carbon's blue, the one box of the net that is not as the others in the friends' colour.
+  page-ink: "#2b3889"
+  head-ink: "#2b3889"
+  head-ink-2: "#00667a"
+  card-grain: "#cfcabb"
+  shadow: "#2b3889"
+  portrait-frame: "#2b3889"
+  # The counters, bars and marks, in the carbon's blue, as the rest of the form.
+  bar: "#2b3889"
+  # The maps as an office floor plan: light paper, the lines in the carbon's blue.
+  maps: {paper: "#f1f0e9", ink: "#2b3889", floor: "#fbfaf6", things: "#8f98c6", water: "#8fb9d6", land: "#eceae1", roads: "#2b3889"}
+dark:
+  paper: "#040806"
+  panel: "#08100b"
+  panel-2: "#0d1711"
+  float: "#122017"
+  rule: "#1e3527"
+  ink: "#c6e2ce"
+  muted: "#8aad97"
+  accent: "#4cf08a"
+  gold: "#6dffa0"
+  on-gold: "#03140a"
+  ally: "#62d8f0"
+  low: "#ff5a52"
+  card-edge: "#21392b"
+  bar-edge: "#3fe67f"
+  title-glow: "#3fe67f"
+  page-texture: {picture: images/grid-dark.svg, fit: tile}
+  head-picture: {picture: images/net-dark.svg, fit: cover}
+  # The grid and the net in the variant's phosphor, the one box of the net that is not as the others in the friends' colour.
+  page-ink: "#3fe67f"
+  head-ink: "#3fe67f"
+  head-ink-2: "#62d8f0"
+  card-grain: "#16281d"
+  shadow: "#000000"
+  portrait-frame: "#4cf08a"
+  # The counters, bars and marks, in the phosphor of the variant.
+  bar: "#4cf08a"
+  # The maps as a terminal's schematic: lines of the variant's phosphor on black, the floor a little lit.
+  maps: {paper: "#030604", ink: "#4cf08a", floor: "#0a160f", things: "#2f8f56", water: "#2f9fb8", land: "#07110b", roads: "#46b874"}
+# The night's colours, three phosphors of a screen: the theme as written is the green one; the day is one, paper and carbon, whatever the night.
+variants:
+  # Green phosphor alone: the running text a paler green, what counts a brighter, full green.
+  - name: Green
+  # Amber phosphor on a cold black, toward its orange: the amber is light alone, the running text a cold bone, what counts the fullest amber, a cyan for friends.
+  - name: Amber
+    dark:
+      paper: "#07090d"
+      panel: "#0d1118"
+      panel-2: "#131923"
+      float: "#19212d"
+      rule: "#2a3444"
+      ink: "#e3e6e9"
+      muted: "#939dab"
+      accent: "#ffa630"
+      gold: "#ff9416"
+      on-gold: "#0b0d12"
+      ally: "#5ad7ea"
+      low: "#ff5f4f"
+      card-edge: "#2a3546"
+      bar-edge: "#ff9d1f"
+      title-glow: "#ff9d1f"
+      card-grain: "#1c2532"
+      portrait-frame: "#ff9d1f"
+      bar: "#ffa630"
+      page-ink: "#ff9d1f"
+      head-ink: "#ff9d1f"
+      head-ink-2: "#5ad7ea"
+      maps: {paper: "#05070a", ink: "#ffa630", floor: "#0e131b", things: "#9a6a1f", water: "#3aa7c2", land: "#0a0d13", roads: "#c98a2a"}
+  # An office monitor's cold light: white-blue on blue-black, what counts a cold white, a green for friends.
+  - name: Blue-white
+    dark:
+      paper: "#05080f"
+      panel: "#0a101d"
+      panel-2: "#10182b"
+      float: "#162036"
+      rule: "#263653"
+      ink: "#dfe9f8"
+      muted: "#93a4c3"
+      accent: "#8cc8ff"
+      gold: "#e8f3ff"
+      on-gold: "#07101f"
+      ally: "#5fe6b2"
+      low: "#ff6470"
+      card-edge: "#2a3c5e"
+      bar-edge: "#8cc8ff"
+      title-glow: "#9fd0ff"
+      card-grain: "#18233b"
+      portrait-frame: "#8cc8ff"
+      bar: "#8cc8ff"
+      page-ink: "#8cc8ff"
+      head-ink: "#8cc8ff"
+      head-ink-2: "#5fe6b2"
+      maps: {paper: "#03060c", ink: "#8cc8ff", floor: "#0b1322", things: "#4a78ad", water: "#46c8b4", land: "#080d18", roads: "#6fa3d8"}

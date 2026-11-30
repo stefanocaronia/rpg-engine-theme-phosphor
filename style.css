@@ -1,0 +1,69 @@
+/* Phosphor's own rules, over the page's: what colours and faces cannot say. By night the phosphor glows a
+   little, as a screen does, and the cards are screens; by day the cards are forms, their title on a strip as a form's. */
+
+/* The campaign's name in the setup as in the top: in the titles' face and capitals, not the story's terminal type in small capitals. */
+.setup-name {
+    font-family: var(--title-font, inherit);
+    font-variant: normal;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* The story's book in the terminal's type, ragged as a printout: justified, a monospaced line opens gaps between its words. */
+.book-text p {
+    text-align: start;
+}
+
+/* The night, in the phosphor of the variant chosen (theme.yaml, variants): every rule here reads the variant's colours, none names a variant. The light of
+   the phosphor is the accent, lit on the titles of the cards and the big numbers. The glow is kept short: a halo around every title of a full sheet blurs
+   the page. The grid and the net are the theme's pictures, in its inks. */
+:root[data-theme="dark"] {
+    --phosphor-light: var(--accent);
+}
+
+:root[data-theme="dark"] :is(.big.num, .widget-lead-value) {
+    color: var(--phosphor-light);
+    text-shadow: 0 0 6px color-mix(in srgb, var(--phosphor-light) 38%, transparent);
+}
+
+:root[data-theme="dark"] .roll-total {
+    text-shadow: 0 0 6px color-mix(in srgb, var(--phosphor-light) 30%, transparent);
+}
+
+:root[data-theme="dark"] :is(.group > summary h3, .card-head h3) {
+    color: var(--phosphor-light);
+    text-shadow: 0 0 6px color-mix(in srgb, var(--phosphor-light) 28%, transparent);
+}
+
+/* What counts is in the variant's own phosphor, as the rest of the page: it stands out by light and by form, not by another hue. Full and brighter where
+   the rest is line, dark words on it, and lit: the main action's button, the dice's, the one that sends, each with a glow of its own colour. */
+:root[data-theme="dark"] :is(.button.gold, .asked-check, .ask-roll, .chat-send, .map-sheet-go, .dice-button, .turn-notice-go) {
+    box-shadow: var(--raise, 0 0 0 transparent), 0 0 16px -3px var(--gold);
+}
+
+/* The player's turn as a lit frame on the black, not a slab of the strong colour: its line and its words glow, its way to the scene the one strong button. */
+:root[data-theme="dark"] .turn-notice {
+    background: var(--panel);
+    box-shadow: inset 0 0 0 1px var(--gold), 0 0 18px -6px var(--gold);
+    color: var(--gold-ink);
+}
+
+:root[data-theme="dark"] .turn-notice-go {
+    background: var(--gold);
+    color: var(--on-gold);
+}
+
+/* The player's turn in the scene's band too: a frame lit on the panel, the name in the strong colour, not a slab. */
+:root[data-theme="dark"] .turn-band.mine {
+    --muted: color-mix(in srgb, var(--ink) 62%, var(--panel));
+    --rule: var(--card-edge);
+    border-color: var(--gold);
+    background: var(--panel);
+    box-shadow: inset 0 0 0 1px var(--gold), 0 0 22px -8px var(--gold);
+    color: var(--ink);
+}
+
+:root[data-theme="dark"] .turn-band.mine h2 {
+    color: var(--gold);
+    text-shadow: 0 0 8px color-mix(in srgb, var(--gold) 45%, transparent);
+}
