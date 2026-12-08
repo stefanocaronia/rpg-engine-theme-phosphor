@@ -2,6 +2,10 @@
 
 A theme for the dashboard of [rpg-engine](https://github.com/stefanocaronia/rpg-engine), for any game system: by night the phosphor of a terminal on black, by day the paper of a company manual and of carbon forms. Titles in a condensed face and capitals, the story in a terminal's monospaced type, the grid of a net drawn in wire at the head of the page. Light and dark, both checked for contrast by the engine.
 
+![Phosphor on the dashboard, by day](preview-light.png)
+
+![Phosphor on the dashboard, by night, in its green](preview-dark.png)
+
 | | Light | Dark (Green) |
 |---|---|---|
 | Page | `#e9e7df` paper | `#040806` black |
@@ -15,7 +19,7 @@ The night comes in three phosphors, which you choose in **Settings › Dashboard
 
 ## Its shapes
 
-Cards with a cut corner, a register mark and a dotted grain; cut buttons and square tabs; bars and marks slanted; sharp shadows; round portraits in a thin frame; maps as an office floor plan by day and a terminal's schematic by night, in the variant's phosphor. By night the titles and the big numbers glow a little, as a screen does. The glow and your turn's lit frame come from its own style sheet, `style.css`. Needs rpg-engine 0.34 or later.
+Cards with a cut corner, a register mark and a dotted grain; cut buttons and square tabs; bars and marks slanted; sharp shadows; round portraits in a thin frame; maps as an office floor plan by day and a terminal's schematic by night, in the variant's phosphor. By night the titles and the big numbers glow a little, as a screen does. The glow and your turn's lit frame come from its own style sheet, `style.css`. Needs rpg-engine 0.45 or later.
 
 ## Install
 
