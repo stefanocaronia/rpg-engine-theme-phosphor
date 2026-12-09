@@ -38,7 +38,7 @@
 /* What counts is in the variant's own phosphor, as the rest of the page: it stands out by light and by form, not by another hue. Full and brighter where
    the rest is line, dark words on it, and lit: the main action's button, the dice's, the one that sends, each with a glow of its own colour. */
 :root[data-theme="dark"] :is(.button.gold, .asked-check, .ask-roll, .chat-send, .map-sheet-go, .dice-button, .turn-notice-go) {
-    box-shadow: var(--raise, 0 0 0 transparent), 0 0 16px -3px var(--gold);
+    box-shadow: var(--raise), 0 0 16px -3px var(--gold);
 }
 
 /* The player's turn as a lit frame on the black, not a slab of the strong colour: its line and its words glow, its way to the scene the one strong button. */
