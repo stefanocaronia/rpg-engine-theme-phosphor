@@ -1,8 +1,8 @@
 # Phosphor, a theme of the dashboard for any game: by night the phosphor of a terminal on black, in three colours, the grid of the net in wire; by day the
 # paper of a company manual and of carbon forms, its ink the blue of the carbon.
 name: Phosphor
-version: 1.1.0
-engine: "0.45"
+version: 1.1.1
+engine: "0.47"
 preview: {dark: preview-dark.png, light: preview-light.png}
 fonts:
   - {family: Saira Condensed, file: fonts/SairaCondensed-SemiBold.ttf, weight: 600, license: fonts/OFL-Saira.txt}
